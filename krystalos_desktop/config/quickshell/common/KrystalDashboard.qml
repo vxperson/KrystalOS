@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Full-screen macOS Dashboard-style app board: one search field at the top and
 // one scrollable grid of installed desktop applications.

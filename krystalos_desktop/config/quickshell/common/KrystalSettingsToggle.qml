@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Labelled on/off row. The page owns the value binding; the row only emits the
 // requested state so the live singleton stays the source of truth.

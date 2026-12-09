@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Applications the user pinned to the dock. Entries come from real XDG desktop
 // applications or from KrystalOS's own app registry, and persist as one JSON

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Shared content column for Krystal Settings. The title and description are
 // surfaced by the shell header, so the page itself starts directly with cards.

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Right-click menu for Start's real applications. Coordinates are local to the
 // Start surface, so callers should use mapToItem(startMenu, mouse.x, mouse.y).

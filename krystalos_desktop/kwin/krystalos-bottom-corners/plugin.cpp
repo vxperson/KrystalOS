@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // KWin effect that rounds only the bottom corners of foreign application
 // windows. KWin 6 already knows how to clip a whole frame to four independent

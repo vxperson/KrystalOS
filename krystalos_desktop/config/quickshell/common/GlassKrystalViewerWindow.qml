@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Normal Mode Krystal Viewer: a KWin-managed toplevel with native decorations and
 // KWin-driven move/resize/animation. Its whole surface takes part in backdrop

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Theme icon shown to the left of a file or folder name. Falls back to a text
 // glyph if the active icon theme does not provide the requested icon.

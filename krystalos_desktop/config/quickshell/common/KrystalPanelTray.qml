@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // StatusNotifier items in the panel. Clicking an icon opens its DBusMenu in
 // KrystalPanelTrayMenu; items without a menu fall back to Activate.

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Running applications shown after the pins. Native KrystalOS apps are matched
 // from their window captions, and foreign windows are grouped by compositor app

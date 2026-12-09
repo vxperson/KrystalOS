@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Titlebar overlay for a non-KrystalOS window. It tracks the compositor's
 // window geometry and sits just above the window. The window's own decoration

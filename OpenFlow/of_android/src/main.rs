@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // OpenFlow Android Subsystem - Core Daemon & CLI Entrypoint
 
@@ -23,7 +23,7 @@ use tracing_subscriber::FmtSubscriber;
 
 #[derive(Parser)]
 #[command(name = "openflow-android")]
-#[command(author = "lnxperson and mohamadaltailouny-ux")]
+#[command(author = "vxperson and mohamadaltailouny-ux")]
 #[command(version = "0.1.0")]
 #[command(about = "Android seamless multi-window streaming & gaming subsystem for OpenFlow", long_about = None)]
 struct Cli {

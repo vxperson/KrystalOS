@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Real recently-used files from the XDG bookmark list. Start's Recommended
 // section reads this model; it never invents documents or apps. KrystalRecentScanner

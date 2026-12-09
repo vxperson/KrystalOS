@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Month grid for the panel calendar, styled after cyan1de: Monday-first cells,
 // an accent today marker, hover scaling, and the shared panel motion language.

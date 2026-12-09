@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // One edge-aware launcher surface for both Start and Search. Keeping a single
 // window is what makes the switch feel like one panel: the surface morphs

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Windows 11-style Start menu built from real installed desktop entries and the
 // real XDG recently-used file list. It is a view only: opening Search, launching

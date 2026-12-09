@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: GPL-2.0-only
-# Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+# Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 # Verify mode selection and clean compositor shutdown on a termination signal.
 # Ctrl+C (SIGINT) shares the on_signal path with SIGTERM; a shell script started
 # with & has SIGINT ignored on entry, so this test uses SIGTERM.

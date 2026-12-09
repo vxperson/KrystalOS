@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Windows 11-style Search view. It searches installed desktop applications and
 // launches them through KrystalAppModel. Results are one flat list, with no

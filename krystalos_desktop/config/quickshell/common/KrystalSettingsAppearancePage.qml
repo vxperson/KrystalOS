@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Appearance page: mode, transparency, accent picker, wallpaper, radii. The
 // Style/Wallpaper tabs mirror the cyan1de settings' appearance sections.

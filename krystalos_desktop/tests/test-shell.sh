@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: GPL-2.0-only
-# Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+# Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 # Load both shell entrypoints offscreen to catch QML regressions.
 # A real PanelWindow cannot be created offscreen, so that specific backend
 # error is accepted while everything else must load cleanly.

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- SPDX-License-Identifier: GPL-2.0-only
-     Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+     Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 
      Nine-slice blur mask for the KrystalOS title bar. FrameSvg turns the alpha
      mask into the QRegion that KWin's blur effect intersects with the

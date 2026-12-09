@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // OpenFlow Liquid Glass Android Dock
 // Displays installed Android apps from a USB-connected phone in floating frosted glass.

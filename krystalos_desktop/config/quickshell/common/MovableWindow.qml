@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Base for KrystalOS-owned PanelWindows. Wayland layer-shell windows are placed
 // by anchors and margins, so dragging updates the anchored margins instead of

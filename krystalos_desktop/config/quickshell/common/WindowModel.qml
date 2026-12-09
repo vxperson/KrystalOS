@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Compositor-neutral list of foreign windows. Normal Mode tails a small KWin
 // bridge log; Light Mode polls sway's tree. The UI only sees stable roles, so

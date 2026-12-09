@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // User-facing dark/light appearance mode, the global transparency switch and
 // the intensity of the glass. Compositor Glass is separate: transparency

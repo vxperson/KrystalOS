@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // KrystalOS-owned icon. Defaults come from KrystalIcons; the vector glyph in
 // DockIcon remains only as a fallback when an icon has no bundled artwork.

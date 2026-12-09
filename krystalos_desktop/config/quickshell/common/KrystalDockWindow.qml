@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Layer-shell window for one KrystalOS dock section. The KrystalOS dock is two
 // pills: the shell controls and the application strip. Each is its own surface

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Light Mode Krystal Viewer. Sway has no backdrop-blur protocol, so this uses the
 // flat movable window base while sharing all viewer behaviour and UI.

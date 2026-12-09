@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // A rounded,tinted sidebar group. In Normal Mode the whole explorer is
 // blurred, so this tint and border read as their own glass pill, matching the

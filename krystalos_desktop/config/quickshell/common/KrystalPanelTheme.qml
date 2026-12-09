@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Panel design tokens. Krystal Settings edits these live and KrystalSettingsStore
 // persists them, so the views never need to know where a value came from.

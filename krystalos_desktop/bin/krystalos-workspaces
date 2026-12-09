@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: GPL-2.0-only
-# Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+# Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 #
 # Compositor-neutral workspace helper for the KrystalOS panel. Normal Mode uses
 # KWin's VirtualDesktopManager; Light Mode uses sway's workspace commands.

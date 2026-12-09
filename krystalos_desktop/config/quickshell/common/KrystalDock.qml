@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Shared KrystalOS dock content. The window base owns the layer-shell surface and
 // its placement, so this component is only the visible pill. Keeping the

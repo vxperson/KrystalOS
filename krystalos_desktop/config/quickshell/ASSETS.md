@@ -1,7 +1,7 @@
 # KrystalOS default artwork
 
 SPDX-License-Identifier: GPL-2.0-only  
-Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 
 The PNG logos in `icons/` and the JPEG wallpapers in `wallpapers/` are the
 default KrystalOS artwork. `krystaloslogo.png` is the Start button icon. The bundled

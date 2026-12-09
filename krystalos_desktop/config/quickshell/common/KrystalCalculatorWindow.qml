@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Light Mode Krystal Calculator. The calculator lives in the shared content
 // component; this shell only supplies the flat layer-shell window geometry

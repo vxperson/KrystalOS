@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // QML-drawn system-tray menu. It lives in a full-screen layer surface (like the
 // panel action popup) because popup windows cannot reliably anchor to a

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // One faint rounded backplate for pointer feedback. Sidebar rows, file rows,
 // Start tiles and Search results all use it so hovering looks the same

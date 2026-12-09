@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Icons used by Krystal Files. KrystalOS ships Breeze, so the icon files are
 // referenced directly: the minimal session has no registered QIcon theme and

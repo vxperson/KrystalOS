@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Which dock-owned overlay is open. Keeping this in one singleton lets the dock
 // buttons, overlay windows and future keyboard shortcuts share one source of

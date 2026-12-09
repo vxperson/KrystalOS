@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Normal Mode hello card. It is a real KWin-managed toplevel, so KWin draws the
 // titlebar and controls, handles dragging/resizing and runs its own window

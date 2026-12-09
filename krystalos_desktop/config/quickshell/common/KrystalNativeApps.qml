@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Shared launch state for the apps that are part of KrystalOS itself. These are
 // real shell-owned windows, not invented XDG desktop entries: Start holds a

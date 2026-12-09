@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Transparent input layer for Start and Search. It exists only while one of
 // those flyouts is open, so a click anywhere outside the flyout or the dock

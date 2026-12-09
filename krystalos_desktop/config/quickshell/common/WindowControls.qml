@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // The three window buttons. Native KrystalOS windows place this directly on
 // their surface; foreign windows put it inside a glass pill (pill: true).

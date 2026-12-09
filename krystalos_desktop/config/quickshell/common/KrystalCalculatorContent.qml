@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Calculator state and UI shared by Krystal Calculator's layer-shell (Light Mode)
 // and KWin-managed (Normal Mode) windows. `window` is either base component.

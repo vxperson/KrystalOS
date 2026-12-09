@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Shared colours. KrystalTheme owns the dark/light mode and transparency
 // switch; this singleton is the stable import surface every view already uses.

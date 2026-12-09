@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Full-screen scrim used only by the Dashboard. Start and Search use the
 // shared KrystalLauncherWindow surface instead, so they do not dim the desktop or

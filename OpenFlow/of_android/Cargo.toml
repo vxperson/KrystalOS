@@ -2,7 +2,7 @@
 name = "of_android"
 version = "0.1.0"
 edition = "2021"
-authors = ["lnxperson", "mohamadaltailouny-ux"]
+authors = ["vxperson", "mohamadaltailouny-ux"]
 description = "High-performance Android multi-window streaming & gaming subsystem for OpenFlow"
 license = "GPL-2.0-only"
 

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Ten numbered workspace buttons for the top panel. One marker slides between
 // cells with the same motion curve as cyan1de's workspace switcher.

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Copyright (C) 2026 lnxperson and mohamadaltailouny-ux
+// Copyright (C) 2026 vxperson and mohamadaltailouny-ux
 //
 // Normal Mode routes global shortcuts through KWin's bridge log: KWin scripts
 // and the native Meta-tap spy write OFKEY lines there. WindowModel is only
